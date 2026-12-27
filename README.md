@@ -302,8 +302,8 @@ that is outside OpenAI's terms, so it was removed.) A ToS-clean way to *use* a
 subscription is to delegate a whole task to the vendor's own CLI (`claude -p`,
 `codex exec`) as a subprocess — but that runs the vendor's agent loop, not
 Mason's harness. To get graph-backed correctness on a subscription you already
-pay for, install Prism as an MCP server in Claude Code or Codex
-(`prism init --global`) rather than routing the model through Mason.
+pay for, set up Prism for Claude Code or Codex in your repository
+(`prism init .`) rather than routing the model through Mason.
 
 ## Testing
 
